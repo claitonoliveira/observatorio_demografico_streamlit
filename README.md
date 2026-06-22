@@ -2,7 +2,7 @@
 
 > Dashboard analítico desenvolvido com **Streamlit**, **Pandas** e **Plotly** para explorar dados populacionais do Censo Demográfico 2022 do IBGE em uma aplicação web Python.
 
-🔗 **[Acesse a aplicação em produção](https://claitonoliveira.github.io/observatorio_demografico_s6/)**
+🔗 **[Acesse a aplicação em produção](https://observatoriodemografico.streamlit.app/)**
 
 ![Preview do Observatório Demográfico](images/og-preview.png)
 
@@ -224,20 +224,6 @@ observatorio-demografico-streamlit/
 
 ---
 
-## Versões da aplicação
-
-Este repositório pode conter duas versões principais:
-
-| Arquivo         | Descrição                                                                                  |
-| --------------- | ------------------------------------------------------------------------------------------ |
-| `app.py`        | Versão nativa, usando componentes padrão do Streamlit                                      |
-| `app_custom.py` | Versão customizada, com CSS adicional e identidade visual mais próxima do projeto original |
-
-A versão `app.py` é recomendada para fins didáticos iniciais, pois evidencia melhor os componentes nativos do Streamlit.
-
-A versão `app_custom.py` demonstra como personalizar visualmente uma aplicação Streamlit usando CSS injetado via `st.markdown()`.
-
----
 
 ## Contexto acadêmico
 
